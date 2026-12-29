@@ -1,0 +1,16 @@
+{
+  "tables_pdf": "0256_03.pdf",
+  "note": "Pages are PDF page numbers of the JILPT tables of every question (Research Series No. 256, 0256_03.pdf). Row labels are the table's own stub labels after Unicode NFKC normalisation.",
+  "rows": {"total": "計", "male": "男性", "female": "女性"},
+  "indicators": [
+    {"name": "job performance",        "question": "Q24_1", "page": 192},
+    {"name": "fairness in management", "question": "Q24_2", "page": 194},
+    {"name": "mental health",          "question": "Q24_3", "page": 196},
+    {"name": "physical health",        "question": "Q24_4", "page": 198},
+    {"name": "enjoyment",              "question": "Q23_3", "page": 170}
+  ],
+  "indicator_columns": ["n", "improved_a_lot", "improved_somewhat", "worsened_somewhat", "worsened_a_lot", "no_effect", "dont_know", "improved_total", "worsened_total"],
+  "excluded_from_D1": "enjoyment",
+  "ai_use": {"question": "Q13", "page": 83, "row": "total", "users_column": "last", "n_columns": 9},
+  "all_respondents": {"question": "SQ01", "page": 3, "row": "total", "n_columns": 4}
+}

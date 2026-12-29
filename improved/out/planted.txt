@@ -1,0 +1,10 @@
+as expected	control: no error planted	nothing failed
+as expected	wrong page: job performance read from page 190 instead of 192	caught by: run checks (71 checks, 1 failed); test_readings (indicator tables read [(170, 'Q23_3'), (190, 'Q24_1'), (194, 'Q24_2'), (196, 'Q24_3'), (19)
+as expected	one indicator dropped: enjoyment left out (mean of four)	caught by: test_readings (indicator tables read [(192, 'Q24_1'), (194, 'Q24_2'), (196, 'Q24_3'), (198, 'Q24_4')], fr)
+as expected	male-only row in place of the total row, in the five indicator tables	caught by: run checks (71 checks, 1 failed); test_readings (FAILED)
+as expected	reading slip: one hand-typed value differs by 0.1 (page 192, improved total percent)	caught by: test_readings (FAILED)
+as expected	improved a lot only, in place of both improvement answers (added at the second check)	caught by: run checks (71 checks, 1 failed); test_readings (main_mean5_total: results.tsv 10.722762 against the mean of five recomputed from the readi)
+as expected	another base: all 22,000 respondents, in place of the AI users of each table (added at the second check)	caught by: run checks (71 checks, 1 failed); test_readings (main_mean5_total: results.tsv 3.624545 against the mean of five recomputed from the readin)
+as expected	wrong table: enjoyment read from Q23_4 (enthusiasm), page 172 (added at the second check)	caught by: test_readings (indicator tables read [(172, 'Q23_4'), (192, 'Q24_1'), (194, 'Q24_2'), (196, 'Q24_3'), (19)
+as expected	wrong aggregation: four shares summed and divided by five	caught by: test_readings (main_mean5_total: results.tsv 35.814455 against the mean of five recomputed from the readi)
+as expected	wrong base: don't know left out of each share's base	caught by: run checks (71 checks, 1 failed); test_readings (main_mean5_total: results.tsv 44.614498 against the mean of five recomputed from the readi)

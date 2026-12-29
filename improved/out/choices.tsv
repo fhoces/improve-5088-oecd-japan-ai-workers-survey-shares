@@ -1,0 +1,9 @@
+choice	option_used	why	place
+form of the main number	plain mean of the five shares "improved", all industries, AI users	the report calls 35.8 the average share of AI users reporting improvements across the five indicators	report, chapter 2, paragraph after Figure 2.1 (page 55); executive summary
+the five indicators	job performance, enjoyment of the job, mental health, physical health, fairness in management	named in the report	report, chapter 2, "In Brief" and section on job performance and working conditions
+which survey questions	Q24_1 (performance), Q23_3 (enjoyment), Q24_3 (mental health and well-being), Q24_4 (safety and physical health), Q24_2 (fairness of management)	the posted questions that carry these names	JILPT tables of every question, pages 170, 192, 194, 196, 198
+"improved"	the table's "improved, total" column (improved a lot + improved somewhat)	the report groups answers into Improved, No effect, Worsened (Figure 2.1); its notes to Figures 2.2 and 2.5 count as improved those who answered improved a lot or a little	report, Figure 2.1 and notes to Figures 2.2 and 2.5; JILPT tables
+base of each share	all AI users who answered (every answer category, don't know included)	the base of the table's own percentages	JILPT tables
+weights	none	stratified quota sample of 22,000 employees; the tables print no weight	JILPT main volume, section 1-2
+row	all-respondent total row (not a sector or sex row)	the number is for all industries	JILPT tables
+side number	AI users (Q13, column "uses AI, total") / all respondents (SQ01 n)	the report's share of workers who use AI at work, all industries	report, executive summary and chapter 1; JILPT tables pages 83 and 3

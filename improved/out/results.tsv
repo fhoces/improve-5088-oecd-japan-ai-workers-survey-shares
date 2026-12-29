@@ -1,0 +1,12 @@
+measure	role	value	value_1dp	target	within_4pct_same_direction	rounds_to_target	verdict	how
+main_mean5_total	main (frozen form)	43.009709	43.0	35.8	False	False	miss	plain mean of the five shares improved, all industries, AI users, from counts
+side_ai_users_share	side number	8.427273	8.4	8.4	True	True	match	AI users (Q13 total) / all respondents (SQ01 total)
+mean5_male	diagnostic D2	42.968889	43.0	43.0	True	True	match	same form, male AI users
+mean5_female	diagnostic D2	43.072702	43.1	43.1	True	True	match	same form, female AI users
+D1_sum4_over5_total	diagnostic D1	35.814455	35.8					sum of the four shares other than enjoyment, divided by five
+D1_sum4_over5_male	diagnostic D1, added after the result	35.751111	35.8					as D1, male AI users
+D1_sum4_over5_female	diagnostic D1, added after the result	35.912209	35.9					as D1, female AI users
+D3_mean5_weighted_by_n_total	diagnostic D3	43.009709	43.0					mean of the five shares weighted by each table's n (the tables print no other weight)
+D4a_mean5_improved_a_lot_total	diagnostic D4	10.722762	10.7					plain mean, improved a lot only
+D4b_mean5_excl_dont_know_total	diagnostic D4	44.614498	44.6					plain mean, don't know left out of the base
+X_mean5_posted_percents_total	cross-check	43.000000	43.0					plain mean of the five posted percents

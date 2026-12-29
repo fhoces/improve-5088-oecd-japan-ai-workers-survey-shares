@@ -1,0 +1,71 @@
+passed	page 192 title starts with Q24_1	Q24_1 	Q24_1 
+passed	Q24_1 total: six answers sum to n		
+passed	Q24_1 total: improved a lot + somewhat = improved total		
+passed	Q24_1 total: worsened somewhat + a lot = worsened total		
+passed	Q24_1 total: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_1 male: six answers sum to n		
+passed	Q24_1 male: improved a lot + somewhat = improved total		
+passed	Q24_1 male: worsened somewhat + a lot = worsened total		
+passed	Q24_1 male: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_1 female: six answers sum to n		
+passed	Q24_1 female: improved a lot + somewhat = improved total		
+passed	Q24_1 female: worsened somewhat + a lot = worsened total		
+passed	Q24_1 female: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	page 194 title starts with Q24_2	Q24_2 	Q24_2 
+passed	Q24_2 total: six answers sum to n		
+passed	Q24_2 total: improved a lot + somewhat = improved total		
+passed	Q24_2 total: worsened somewhat + a lot = worsened total		
+passed	Q24_2 total: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_2 male: six answers sum to n		
+passed	Q24_2 male: improved a lot + somewhat = improved total		
+passed	Q24_2 male: worsened somewhat + a lot = worsened total		
+passed	Q24_2 male: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_2 female: six answers sum to n		
+passed	Q24_2 female: improved a lot + somewhat = improved total		
+passed	Q24_2 female: worsened somewhat + a lot = worsened total		
+passed	Q24_2 female: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	page 196 title starts with Q24_3	Q24_3 	Q24_3 
+passed	Q24_3 total: six answers sum to n		
+passed	Q24_3 total: improved a lot + somewhat = improved total		
+passed	Q24_3 total: worsened somewhat + a lot = worsened total		
+passed	Q24_3 total: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_3 male: six answers sum to n		
+passed	Q24_3 male: improved a lot + somewhat = improved total		
+passed	Q24_3 male: worsened somewhat + a lot = worsened total		
+passed	Q24_3 male: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_3 female: six answers sum to n		
+passed	Q24_3 female: improved a lot + somewhat = improved total		
+passed	Q24_3 female: worsened somewhat + a lot = worsened total		
+passed	Q24_3 female: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	page 198 title starts with Q24_4	Q24_4 	Q24_4 
+passed	Q24_4 total: six answers sum to n		
+passed	Q24_4 total: improved a lot + somewhat = improved total		
+passed	Q24_4 total: worsened somewhat + a lot = worsened total		
+passed	Q24_4 total: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_4 male: six answers sum to n		
+passed	Q24_4 male: improved a lot + somewhat = improved total		
+passed	Q24_4 male: worsened somewhat + a lot = worsened total		
+passed	Q24_4 male: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q24_4 female: six answers sum to n		
+passed	Q24_4 female: improved a lot + somewhat = improved total		
+passed	Q24_4 female: worsened somewhat + a lot = worsened total		
+passed	Q24_4 female: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	page 170 title starts with Q23_3	Q23_3 	Q23_3 
+passed	Q23_3 total: six answers sum to n		
+passed	Q23_3 total: improved a lot + somewhat = improved total		
+passed	Q23_3 total: worsened somewhat + a lot = worsened total		
+passed	Q23_3 total: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q23_3 male: six answers sum to n		
+passed	Q23_3 male: improved a lot + somewhat = improved total		
+passed	Q23_3 male: worsened somewhat + a lot = worsened total		
+passed	Q23_3 male: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	Q23_3 female: six answers sum to n		
+passed	Q23_3 female: improved a lot + somewhat = improved total		
+passed	Q23_3 female: worsened somewhat + a lot = worsened total		
+passed	Q23_3 female: every posted percent = count / n (to 0.05)	all agree	all agree
+passed	page 83 title starts with Q13	Q13 	Q13 
+passed	Q13 total: posted percent of AI users = count / n (to 0.05)		
+passed	n of the five indicator tables = AI users of Q13		
+passed	page 3 title starts with SQ01	SQ01 	SQ01 
+passed	SQ01 total: male + female + no answer = n		
+passed	frozen form from counts = from posted percents (to 0.05)	43.0097	43.0

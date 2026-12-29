@@ -1,0 +1,59 @@
+Frozen note, study 5088, "Artificial Intelligence and the Labour Market in Japan" (OECD, 2025), https://doi.org/10.1787/b825563e-en
+Clock (from the command date): Tue Dec 29 14:13:49 PST 2026
+Written before this builder read the posted JILPT tables of the five indicators or of AI use.
+
+THIS BUILD IS NOT BLIND. Before freezing, the builder knew from the census project's earlier score of the study that: the five posted shares of the
+indicators average 43.0 percent; 35.8 equals the sum of four of them (all but enjoyment) divided by five; the report prints 43.0 and
+43.1 percent for male and female AI users. The builder has not seen the five shares themselves.
+
+1. Main number. 35.8 percent: across all industries, the average share of AI users in Japan who report improvements across the five
+   indicators of job performance and working conditions (chapter 2, section on job performance and working conditions, page 55 of the
+   report, the paragraph after Figure 2.1; repeated in the executive summary). The five indicators, named in the paper: job performance,
+   enjoyment (of the job), mental health, physical health, fairness in management. No table or figure prints 35.8.
+   Paper's words for the form: "average of five indicators" / "the average share of AI users ... across the five indicators".
+
+2. Form that decides (frozen). The plain (unweighted) mean of the five posted shares "Improved", all industries, base = AI users who
+   answered that question, one share per indicator, taken from the JILPT tables of every question (JILPT Research Series No. 256, file
+   0256_03.pdf, PDF pages 170, 192, 194, 196 and 198 as found by that score).
+   Open choices, frozen now:
+   a. "Improved" = the sum of the two improvement answers (improved a lot + improved somewhat/slightly), as the paper's Figure 2.1 groups
+      answers into Improved / No effect / Worsened. If the table prints only one improvement category, that one.
+   b. Share = improved count / the table's total N of the all-industry row (all AI users answering, every answer category in the
+      denominator, as the table's own percentages are based). Computed from the posted counts; the posted percentages are a cross-check
+      (they must agree to 0.05 points).
+   c. No weights: the survey is a stratified quota sample of 22,000 employees (main volume, section 1-2), and no weight is applied in
+      the main form.
+   d. The all-industry total row of each table (not a sector row, not a sex row).
+
+3. Match rule (in these words): within 4 percent in levels and the same direction; AND, since the number would let the band pass a
+   wrong variant, it must round to the printed digits, 35.8. Both conditions hold together. A number that rounds to 35.8 but lies
+   outside the 4 percent band is a miss. A miss is recorded as a miss; the level of any form found after a miss is set by the census project, not by the builder.
+
+4. Diagnostics named in advance (reported apart, they never decide):
+   D1. The sum of the four shares other than enjoyment, divided by five.
+   D2. The same plain mean of the five shares for male and for female AI users, if the tables print sex rows; targets 43.0 and 43.1
+       (paper, chapter 2, section on gender). Same match rule for each.
+   D3. The mean of the five shares weighted by anything the table offers (the N of each indicator's base; any weight column if printed).
+   D4. The plain mean with "Improved a lot" only, and the mean excluding "don't know" from the base, if such categories exist.
+
+5. Side number. 8.4 percent of workers (employees) in Japan use AI at work, including generative AI, across all industries (executive
+   summary; chapter 1). Form: from the posted counts of the question on AI use at work, all-industry total row, the count of respondents
+   who use AI at work (any AI including generative AI) divided by all respondents (N = 22,000). Same match rule: within 4 percent and
+   it must round to 8.4. A miss of the side number while the main number matches keeps the level (a rule of the census project).
+
+6. Inputs. JILPT Research Series No. 256, tables of every question, https://www.jil.go.jp/institute/research/2025/documents/0256_03.pdf
+   (posted by the survey's publisher, an agency; the report's author sat on the survey's study group). Main volume 0256.pdf for the
+   sample. The copy fetched by the score is used; its size and sha256 go in inputs/SOURCES.tsv. Shares published by a statistical agency
+   are raw data under the census project's rules: level 7 on a match, 5 on a miss (scale of 1 to 7).
+
+7. Tests that must fail (planted errors): reading the wrong page for one indicator; one indicator dropped (mean of four); a male-only
+   row in place of the total row; a hand-typed value file that differs by a reading slip. The code reads values from the PDF by page and
+   row; a test compares the readings with a small hand-typed file kept out of the repository.
+
+Added after the first run (Tue Dec 29 14:18:58 PST 2026), nothing above changed:
+- Where the side number's parts are read: AI users = the column "uses AI, total" of question Q13, all-respondent row (PDF page 83);
+  all respondents = n of question SQ01, total row (PDF page 3). The five indicator tables have the same base n as that AI-user count.
+- The five tables: job performance Q24_1 (p.192), fairness in management Q24_2 (p.194), mental health and well-being Q24_3 (p.196),
+  safety and physical health at the workplace Q24_4 (p.198), enjoyment of the job Q23_3 (p.170). Each prints an "improved, total" column,
+  equal to the sum of its two improvement answers (choice 2a).
+- After the result, D1 was also computed for male and female AI users (marked as added after the result).

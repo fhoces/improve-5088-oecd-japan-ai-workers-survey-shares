@@ -1,0 +1,9 @@
+# The posted PDFs, the hand-typed copy of posted values and the raw readings stay out of the repository.
+*.pdf
+*.zip
+__pycache__/
+*.pyc
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/test/hand_values.tsv
+improved/out/readings.tsv

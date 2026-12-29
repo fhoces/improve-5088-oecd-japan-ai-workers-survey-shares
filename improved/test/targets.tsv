@@ -1,0 +1,5 @@
+measure	target	place_in_report	rule
+main_mean5_total	35.8	chapter 2, paragraph after Figure 2.1 (page 55); executive summary	band 4 percent, same direction, rounds to 35.8
+mean5_male	43.0	chapter 2, section on gender and the impact of AI	band 4 percent, same direction, rounds to 43.0
+mean5_female	43.1	chapter 2, section on gender and the impact of AI	band 4 percent, same direction, rounds to 43.1
+side_ai_users_share	8.4	executive summary; chapter 1	band 4 percent, same direction, rounds to 8.4
