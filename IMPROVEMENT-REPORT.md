@@ -5,8 +5,8 @@
 | Study | Artificial Intelligence and the Labour Market in Japan |
 | Authors | OECD, 2025 |
 | Version used | OECD Publishing, 2025, https://doi.org/10.1787/b825563e-en |
-| Census score before | 4 of 7: as in the census |
-| Census score after | 5 of 7: the chain runs from the survey agency's posted tables and the main number misses; marks "not blind", "the main number is not printed in a table or figure" |
+| Census score before | 3 of 6: as in the census |
+| Census score after | 4 of 6: the chain runs from the survey agency's posted tables and the main number misses; marks "not blind", "the main number is not printed in a table or figure" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.22 dollars at API list prices: 2.38 for the searches, the code and its checks and 2.84 for the second check and this repository |
@@ -42,7 +42,7 @@ respondents. `test/` holds the printed targets, the test against a hand-typed fi
 - Diagnostics (they do not decide): the sum of the four shares other than enjoyment, divided by five, is 35.81 percent (35.75 for
   men, 35.91 for women; the last two were computed after the result). Weighting the five shares by each table's n gives 43.01 (all
   five tables have the same base). Improved a lot only: 10.72. Don't know left out of the base: 44.61.
-- The project lead ruled on 29 December 2026 that the level stays at 5. The four-over-five form gives the main number, 35.8, but
+- The project lead ruled on 29 December 2026 that the level stays at 4. The four-over-five form gives the main number, 35.8, but
   it does not give the report's own 43.0 and 43.1 percent for men and women, which the plain mean of the five gives. So it does not
   count as a form that gives every printed main number, and the level does not rise.
 - 71 checks on the readings pass: in every row the answers sum to n, the "improved, total" column equals its two parts, and each
