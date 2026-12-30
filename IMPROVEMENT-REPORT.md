@@ -84,3 +84,7 @@ From the folder `improved/`, with Python 3.11 and PyMuPDF 1.27.2, and the tables
 `improved/code/` (the script and its settings), `improved/test/` (targets, the test, the planted errors), `improved/out/`
 (results, checks, choices, planted errors), `improved/log/frozen.txt` (the form fixed before the run, with its clock),
 `improved/inputs/SOURCES.tsv` (address, size and sha256 of the posted PDFs, which are not included), `improved/README.md`.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change.
